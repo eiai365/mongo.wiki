@@ -230,8 +230,9 @@ RHEL 6.2 (on the centos6-perf distro), Enterprise RHEL 7.0 (on the rhel70-small 
 Enterprise Windows 2008R2 (on the windows-64-vs2015-small distro) build variants to ensure 
 coverage of major MongoDB platforms.
 
+See [etc/evergreen_yml_components/definitions.yml](https://github.com/mongodb/mongo/blob/ed82e0d8043fe14fc5c2746f675a13372e9235d9/etc/evergreen_yml_components/definitions.yml#L4115)
 ```yaml
-# etc/evergreen.yml
+# etc/evergreen_yml_components/definitions.yml
 
 - <<: *benchmark_template
   name: benchmarks_my_feature_name
