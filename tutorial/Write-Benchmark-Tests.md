@@ -123,11 +123,18 @@ use the MongoDB version. There are a few differences as a result of this rule, i
 1. `mongo::ProcessInfo` should be used for getting hardware information in favor of Google 
 Benchmark's version.
 
+Add my_bm.cpp to the respective resmoke.py suite yaml file. 
+For example add src/mongo/db/repl/oplog_application_bm.cpp to buildscripts/resmokeconfig/suites/benchmarks_replication.yml
+
+## Building Benchmark tests
+
+`ninja -f build.ninja -j 100 install-benchmarks  # causes build/benchmarks.txt to be created`
+
 ## Running a Benchmark
 
 #### Running a benchmark through resmoke.py
 
-`./buildscripts/resmoke.py run --suite=benchmarks [/optional/path/to/benchmark/test/binary]`
+`./buildscripts/resmoke.py run --suite=benchmarks_first_half [/optional/path/to/benchmark/test/binary]`
 
 The results from the above command will be printed to the console and look like the following.
 
