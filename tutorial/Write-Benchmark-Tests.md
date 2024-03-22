@@ -260,7 +260,7 @@ See [etc/evergreen_yml_components/definitions.yml](https://github.com/mongodb/mo
 
 ## Understanding Benchmark Results in Evergreen
 
-### Benchmark thresholds
+#### Benchmark thresholds
 Some benchmarks have certain thresholds that they are compared against. These thresholds are set on a
 per variant basis, as benchmarks may have different characteristics depending on the underlying machine.
 These thresholds are automatically applied when the benchmarks are run in Evergreen. You can modify
