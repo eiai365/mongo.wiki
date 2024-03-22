@@ -260,6 +260,12 @@ See [etc/evergreen_yml_components/definitions.yml](https://github.com/mongodb/mo
 
 ## Understanding Benchmark Results in Evergreen
 
+### Benchmark thresholds
+Some benchmarks have certain thresholds that they are compared against. These thresholds are set on a
+per variant basis, as benchmarks may have different characteristics depending on the underlying machine.
+These thresholds are automatically applied when the benchmarks are run in Evergreen. You can modify
+these thresholds by touching [this file](https://github.com/mongodb/mongo/blob/master/etc/performance_thresholds.yml).
+
 #### Interpreting Graphs in the Perf Plugin
 The main difference between benchmarks and most other existing performance tests is that the 
 result is presented as latency, not throughput. This means lower numbers on the graphs are better, 
