@@ -122,8 +122,12 @@ Class Members
 
 ``` sourceCode
 class Foo {
+public:
+    int bar;
+protected:
+    int _example;
 private:
-    int _bar;
+    int _exampleTwo;
 };
 ```
 
